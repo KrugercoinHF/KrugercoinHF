@@ -1,38 +1,71 @@
-# KrugercoinHF
+<h1 align="center">KrugercoinHF</h1>
 
-### Building useful technology with purpose
+<p align="center">
+  Building useful technology with purpose: human-governed AI, responsible automation, and community-centered tools.
+</p>
 
-Independent software builder exploring human-governed AI, responsible automation, community connectivity, and practical digital tools.
+<p align="center">
+  <a href="#mission">Mission</a> ·
+  <a href="#the-founding-city-vision">Founding-city vision</a> ·
+  <a href="#the-five-lens-loop">Five-lens loop</a> ·
+  <a href="#selected-public-projects">Projects</a> ·
+  <a href="#principles">Principles</a>
+</p>
 
-My work focuses on building carefully scoped prototypes, documenting their limitations, and validating security and reliability before claiming production readiness.
+---
 
-## Areas of work
+## Mission
 
-- **Human-governed AI:** approval-led agents, orchestration, auditability, and accountable automation.
-- **Community technology:** digital inclusion, connectivity, and tools intended to serve people and communities.
-- **Engineering tools:** developer workflows, local computing, and interactive infrastructure visualisation.
-- **Responsible systems:** least-privilege access, secure defaults, testing, and evidence-led releases.
+Build an ecosystem where people and communities can use intelligent tools with agency, safety, and dignity. Start with useful, testable products; connect them through clear interfaces and shared standards; keep consequential decisions accountable to people.
+
+## The founding-city vision
+
+**Buddy Agency Sovereign Civilisation** is a long-term concept for a human-governed digital city: a network of products, services, and agents that helps people learn, build, coordinate, and create sustainable opportunities together.
+
+The city is a mission and architecture direction, not a claim that a complete institution or integrated platform already exists. Workstreams are developed and validated independently, with clear boundaries between prototypes and operational services.
+
+<table>
+  <tr>
+    <td><strong>People first</strong><br>Tools should expand meaningful choice and capability.</td>
+    <td><strong>Many parts, one purpose</strong><br>Products stay independently understandable and connect through explicit contracts.</td>
+    <td><strong>Earn trust</strong><br>Evidence, consent, and human oversight matter more than impressive claims.</td>
+  </tr>
+</table>
+
+## The five-lens loop
+
+An intended working model for designing and improving the ecosystem—not a claim that five independent agents are currently running.
+
+| Lens | Question | Contribution |
+|---|---|---|
+| **Mission keeper** | Does this serve the purpose? | Preserve the founding intent and community benefit. |
+| **Researcher** | What do we actually know? | Gather sources, constraints, and uncertainty. |
+| **Architect** | How should the parts fit? | Define interfaces, ownership, and system boundaries. |
+| **Builder** | What can we make and test? | Deliver a small, working increment with evidence. |
+| **Steward** | What could go wrong? | Review safety, privacy, reliability, and release readiness. |
+
+Each cycle should leave behind a short decision record: purpose, evidence, chosen approach, unresolved risks, and the next measurable step. Memory should preserve those records and their sources—not turn assumptions into facts.
 
 ## Selected public projects
 
-- [Buddy Computer Forge](https://github.com/KrugercoinHF/buddy-computer-forge) — a local FastAPI control-plane prototype with owner authentication, worker enrolment, task workflows, and approval gates. It is an engineering project, not a claim of unrestricted or production-certified computer control.
+- [Buddy Computer Forge](https://github.com/KrugercoinHF/buddy-computer-forge) — a local control-plane prototype with owner authentication, worker enrolment, task workflows, and approval gates. It is not unrestricted or production-certified computer control.
 - [Rack Visualization](https://github.com/KrugercoinHF/rack-visualization) — React and TypeScript components for interactive server-rack and data-centre layouts.
 - [BuddyBot](https://github.com/KrugercoinHF/BuddyBot) — an early companion-dashboard interface prototype.
 
-## Longer-term direction
+Some related work is private and is not listed here.
 
-**Buddy Agency Sovereign Civilisation** is a developing vision for a human-governed, AI-enabled digital ecosystem that creates sustainable opportunities for people and communities. Its workstreams are being developed and validated individually; the vision should not be mistaken for a fully integrated or operational institution.
+## Principles
 
-Some related projects are private and are not listed here.
+- **Human authority:** require approval for consequential actions.
+- **Least privilege:** grant only the access needed for a specific task.
+- **Evidence before claims:** test and document before calling something reliable or ready.
+- **Clear boundaries:** state what is prototype, deployed, and independently verified.
+- **Community benefit:** build technology to serve people, not the other way around.
 
-## Engineering principles
+## Current direction
 
-- Human approval for consequential actions.
-- Least-privilege access and secure handling of credentials.
-- Tests and evidence before release claims.
-- Clear documentation of prototype and production boundaries.
-- Technology should serve people and communities.
+Develop useful products one at a time, strengthen their security and release practices, and connect them only when their responsibilities and interfaces are clear. A polished interface should make the system easier to understand—not hide its limits.
 
 ## Collaboration
 
-I welcome thoughtful collaboration on responsible AI, community-oriented technology, developer tools, and digital inclusion. For public project discussions, please use the relevant repository's issue tracker.
+I welcome thoughtful collaboration on responsible AI, community technology, developer tools, and digital inclusion. Please use the relevant public project's issue tracker for project discussions.
